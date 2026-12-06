@@ -1,4 +1,5 @@
 date,name,distance_miles,duration,duration_seconds,avg_pace_per_mile,avg_heartrate,max_heartrate,elevation_gain_ft,hr_zone_1_sec,hr_zone_2_sec,hr_zone_3_sec,hr_zone_4_sec,hr_zone_5_sec,activity_id
+2026-12-05 11:10,Lunch Run,4.01,47:16,2836,11:48,143.2,165.0,164.0,548.0,2288.0,0.0,0.0,0.0,21240819809
 2026-12-04 11:44,Morning Run,6.52,1:15:57,4557,11:39,145.7,171.0,429.8,862.0,3356.0,339.0,0.0,0.0,21228640472
 2026-12-03 10:13,Morning Run,4.53,48:57,2937,10:47,155.1,190.0,370.7,401.0,1729.0,695.0,91.0,0.0,21215771142
 2026-12-01 10:13,Morning Run,3.72,36:53,2213,9:54,156.2,182.0,95.1,246.0,1172.0,797.0,0.0,0.0,21190505146
